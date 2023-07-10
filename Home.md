@@ -4,3 +4,5 @@ myFridge is an original app powered by MERN stack and Open ai that generates rec
 
 [Backend Routes](https://github.com/LetsGitFunky/myFridge/wiki/Backend-Routes)
 
+[Frontend Routes](https://github.com/LetsGitFunky/myFridge/wiki/Frontend-Routes)
+
