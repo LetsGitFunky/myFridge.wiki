@@ -17,5 +17,8 @@
 ### 5. Saved Ingredients Recipe Generator
   + Users can create new Recipes via their saved ingredients
 
-### 1. Saved Recipes
+### 6. Saved Recipes
   + Users can save generated recipes to their cookbook
+
+### 7. OpenAI API
+  + All recipes generated via OpenAi API
