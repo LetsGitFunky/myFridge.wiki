@@ -1,1 +1,1 @@
-Welcome to the myFridge wiki!
+myFridge is an original app powered by MERN stack and Open ai that generates recipes based on user-input ingredients. Let's get cookin!
