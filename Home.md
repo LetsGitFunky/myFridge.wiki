@@ -8,3 +8,5 @@ myFridge is an original app powered by MERN stack and Open ai that generates rec
 
 [Schema](https://github.com/LetsGitFunky/myFridge/wiki/Schema)
 
+[Sample State](https://github.com/LetsGitFunky/myFridge/wiki/Sample-State)
+
