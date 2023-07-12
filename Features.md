@@ -20,5 +20,8 @@
 ### 6. Saved Recipes
   + Users can save generated recipes to their cookbook
 
-### 7. OpenAI API
+### 7. Saved Recipe Notes
+  + Users can leave a note on their saved recipes
+
+### 8. OpenAI API
   + All recipes generated via OpenAi API
