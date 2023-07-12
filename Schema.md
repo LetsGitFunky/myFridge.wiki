@@ -43,4 +43,21 @@ body: String}]},
 timestamps: true
 });
 
-...
+### const SavedRecipeSchema = new Schema({
+user: {
+type: Schema.Types.ObjectId,
+ref: "User",
+},
+
+recipe: {
+type: Object,
+required: true,
+note: {
+type: String,
+default: "",
+}
+},
+
+{
+timestamps: true
+});
